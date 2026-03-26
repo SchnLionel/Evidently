@@ -1,0 +1,14 @@
+[project]
+name = "taxi-monitoring"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "evidently>=0.7.21",
+    "pandas>=3.0.1",
+    "prefect>=3.6.23",
+    "psycopg[binary]>=3.3.3",
+    "pytz>=2026.1.post1",
+    "scikit-learn>=1.8.0",
+]

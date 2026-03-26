@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.prefect/
+NYC-monitoring-workspace/
+NYC-monitoring-workspace-legacy/
+datascientest-workspace/
+reproduction_workspace/
+workspace/
+*.html
+*.json
+.DS_Store
